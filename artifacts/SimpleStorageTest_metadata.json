@@ -1,0 +1,82 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "beforeEach",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "testSetAndEvent",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "testSetAndEventNegative",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"tests/SimpleStorage_test.sol": "SimpleStorageTest"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/SimpleStorage.sol": {
+			"keccak256": "0xd153b868bc4bfa58ce06e2c84b41edd78d4d84012ee8e82a12ffd99485910f55",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://1ea9f9adc7374a255f35775be67d5e91b649091885b81a7c3658a75879fcbcdc",
+				"dweb:/ipfs/QmYMusGbWTZG7Yhg5hoodNa1G2KS78fRfzJKhLYJYViy31"
+			]
+		},
+		"remix_tests.sol": {
+			"keccak256": "0xe2783cdc204cba8c72494119339f1d90f9022b15d6c718c668b7f097d8e29787",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://bb6a22e64c7f16bcaab63b1c1a1b269d5be8a6d37bdd9dec1718477ab916b18e",
+				"dweb:/ipfs/QmdkW1tT5iadBvaHMCoskhDGZKnfdg8o1D9CcoQYtdJet7"
+			]
+		},
+		"tests/SimpleStorage_test.sol": {
+			"keccak256": "0x3a5c70708d2770b4ebeb9a77024f082e2640d0d865106fcfac2ef2fc48ed1474",
+			"urls": [
+				"bzz-raw://3c7e3c2a879f724ad8394624c7cc64a4c966d921e6f4049e8363d4d283d0b064",
+				"dweb:/ipfs/QmUi4fjGed8rTfEtG9mkrZSaa33aA2sTMP7UVFeiBJHD5i"
+			]
+		}
+	},
+	"version": 1
+}
